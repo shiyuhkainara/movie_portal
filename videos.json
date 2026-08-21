@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-04-01T03:20:31.025721+00:00",
+  "updated_at": "2026-08-21T08:17:28.703767+00:00",
   "videos": [
+    {
+      "video_id": "G3p2k2gdtkM",
+      "title": "⑤ 座談・質疑応答",
+      "published_at": "2026-08-11T14:25:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/G3p2k2gdtkM/maxresdefault.jpg",
+      "tags": [],
+      "privacy": "unlisted"
+    },
+    {
+      "video_id": "S7wbvtd2LsE",
+      "title": "④佐久間先生　デジタル化がもたらす未来展望とメリット",
+      "published_at": "2026-08-11T14:24:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/S7wbvtd2LsE/maxresdefault.jpg",
+      "tags": [],
+      "privacy": "unlisted"
+    },
+    {
+      "video_id": "6-BaVE0ohvw",
+      "title": "③梅山先生　特許技術✖️デジタルによる自費治療獲得スキーム",
+      "published_at": "2026-08-11T14:22:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/6-BaVE0ohvw/maxresdefault.jpg",
+      "tags": [],
+      "privacy": "unlisted"
+    },
+    {
+      "video_id": "ve-SeRXYt4I",
+      "title": "②神山・伊藤　ZERO SYSTEMデジタル化の将来展望と技工所から見たエラー対策",
+      "published_at": "2026-08-11T14:20:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/ve-SeRXYt4I/maxresdefault.jpg",
+      "tags": [],
+      "privacy": "unlisted"
+    },
+    {
+      "video_id": "R2CBBFcKjAg",
+      "title": "①奈良倫之　ベーシックから難症例まで、データに基づいた対応例",
+      "published_at": "2026-08-11T14:14:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/R2CBBFcKjAg/maxresdefault.jpg",
+      "tags": [],
+      "privacy": "unlisted"
+    },
     {
       "video_id": "1ZMIVlGgRfo",
       "title": "令和8年　保険改定（千葉県版）",
