@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-08-26T00:38:49.597523+00:00",
+  "updated_at": "2026-12-08T14:52:16.013015+00:00",
   "videos": [
+    {
+      "video_id": "HU5XKY3zQi4",
+      "title": "日常の歯科診療に必要な、患者の全身状態と薬剤の評価",
+      "published_at": "2026-12-08T13:20:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/HU5XKY3zQi4/maxresdefault.jpg",
+      "tags": [],
+      "privacy": "unlisted"
+    },
+    {
+      "video_id": "07DlhoxzZbo",
+      "title": "2026/08/30 歯友会×TUBC　東金バスケットボールクリニック",
+      "published_at": "2026-10-16T01:51:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/07DlhoxzZbo/maxresdefault.jpg",
+      "tags": [
+        "11",
+        "2",
+        "28"
+      ],
+      "privacy": "public"
+    },
+    {
+      "video_id": "mtTEaxyXj8U",
+      "title": "R8 歯友会リクルート映像 （ドクター）",
+      "published_at": "2026-10-16T01:40:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/mtTEaxyXj8U/maxresdefault.jpg",
+      "tags": [],
+      "privacy": "public"
+    },
+    {
+      "video_id": "jDyZj8yOO3Y",
+      "title": "R8 歯友会リクルート映像(歯科衛生士)",
+      "published_at": "2026-10-16T01:40:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/jDyZj8yOO3Y/maxresdefault.jpg",
+      "tags": [],
+      "privacy": "public"
+    },
+    {
+      "video_id": "t68iTtpf-vM",
+      "title": "R8 歯友会リクルート映像（デンタルアシスタント（歯科助手））",
+      "published_at": "2026-10-16T01:40:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/t68iTtpf-vM/maxresdefault.jpg",
+      "tags": [],
+      "privacy": "public"
+    },
+    {
+      "video_id": "kNhWOgCCX3s",
+      "title": "26 08 30 夏休みバスケット教室映像",
+      "published_at": "2026-10-16T01:40:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/kNhWOgCCX3s/maxresdefault.jpg",
+      "tags": [
+        "11",
+        "2",
+        "28"
+      ],
+      "privacy": "public"
+    },
+    {
+      "video_id": "E7uV6t2wfVY",
+      "title": "2026/08/30 歯友会×TUBC　東金バスケットボールクリニック",
+      "published_at": "2026-10-01T12:47:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/E7uV6t2wfVY/maxresdefault.jpg",
+      "tags": [
+        "11",
+        "2",
+        "28"
+      ],
+      "privacy": "public"
+    },
+    {
+      "video_id": "AW5GqW91DDQ",
+      "title": "2026,8,30 歯友会×TUBC 東金バスケットクリニック",
+      "published_at": "2026-09-09T02:59:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/AW5GqW91DDQ/maxresdefault.jpg",
+      "tags": [
+        "11",
+        "2",
+        "28"
+      ],
+      "privacy": "public"
+    },
     {
       "video_id": "G3p2k2gdtkM",
       "title": "⑤ 座談・質疑応答",
@@ -46,30 +126,6 @@
       "title": "令和8年　保険改定（千葉県版）",
       "published_at": "2026-03-30T13:32:31Z",
       "thumbnail": "https://i.ytimg.com/vi/1ZMIVlGgRfo/maxresdefault.jpg",
-      "tags": [],
-      "privacy": "unlisted"
-    },
-    {
-      "video_id": "t68iTtpf-vM",
-      "title": "R8 歯友会リクルート映像（デンタルアシスタント（歯科助手））",
-      "published_at": "2026-02-02T13:22:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/t68iTtpf-vM/maxresdefault.jpg",
-      "tags": [],
-      "privacy": "unlisted"
-    },
-    {
-      "video_id": "jDyZj8yOO3Y",
-      "title": "R8 歯友会リクルート映像(歯科衛生士)",
-      "published_at": "2026-02-02T13:19:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/jDyZj8yOO3Y/maxresdefault.jpg",
-      "tags": [],
-      "privacy": "unlisted"
-    },
-    {
-      "video_id": "mtTEaxyXj8U",
-      "title": "R8 歯友会リクルート映像 （ドクター）",
-      "published_at": "2026-02-02T13:12:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/mtTEaxyXj8U/maxresdefault.jpg",
       "tags": [],
       "privacy": "unlisted"
     },
