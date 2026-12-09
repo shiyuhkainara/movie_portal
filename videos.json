@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-08T14:52:16.013015+00:00",
+  "updated_at": "2026-12-09T08:05:08.726684+00:00",
   "videos": [
+    {
+      "video_id": "Qer4wHUhccg",
+      "title": "社員総会2026 PV",
+      "published_at": "2026-12-08T15:08:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/Qer4wHUhccg/maxresdefault.jpg",
+      "tags": [],
+      "privacy": "unlisted"
+    },
     {
       "video_id": "HU5XKY3zQi4",
       "title": "日常の歯科診療に必要な、患者の全身状態と薬剤の評価",
